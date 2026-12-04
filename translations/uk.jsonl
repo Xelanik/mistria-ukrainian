@@ -8245,9 +8245,9 @@
 {"key":"Conversations/Bank/Josephine/Museum Lines/spirit_mushroom/spirit_mushroom/init","hash":"e7feb2c777","msgstr":"Світний $Гриб духів$ у Музеї... Я ніколи такого не бачила. Який колір!"}
 {"key":"Conversations/Bank/Josephine/Museum Lines/spirit_mushroom/spirit_mushroom/1","hash":"b33890431c","msgstr":"Цікаво, чи вийде з нього гарний чай?"}
 {"key":"Conversations/Bank/Juniper/Banked Lines/back_to_sleep/back_to_sleep/init","hash":"aa0a2b97ef","msgstr":"Вітаю в Лазні..."}
-{"key":"Conversations/Bank/Juniper/Banked Lines/back_to_sleep/back_to_sleep/1","hash":"bbdefcab8d","msgstr":"А, це ти. Говори з Дозі, я йду досипати."}
-{"key":"Conversations/Bank/Juniper/Banked Lines/back_to_sleep/back_to_sleep_b/init","hash":"01f911f087","msgstr":"Привіт, [Ari]. По ванну?"}
-{"key":"Conversations/Bank/Juniper/Banked Lines/balor_gets_me_supplies/balor_gets_me_witchvine/init","hash":"a0fb9995f5","msgstr":"Лише Балор у містечку може дістати мені сушений корінь відьминої лози, але він не розкриває своїх джерел. Це дратує!"}
+{"key":"Conversations/Bank/Juniper/Banked Lines/back_to_sleep/back_to_sleep/1","hash":"bbdefcab8d","msgstr":"А, це ти. Поговори з Дозі, я йду ще посплю."}
+{"key":"Conversations/Bank/Juniper/Banked Lines/back_to_sleep/back_to_sleep_b/init","hash":"01f911f087","msgstr":"Привіт, [Ari]. Хочеш скупатися?"}
+{"key":"Conversations/Bank/Juniper/Banked Lines/balor_gets_me_supplies/balor_gets_me_witchvine/init","hash":"a0fb9995f5","msgstr":"Лише Балор може дістати мені сушений корінь відьминої лози, але він не розкриває своїх секретів. Це дратує!"}
 {"key":"Conversations/Bank/Juniper/Banked Lines/basement/basement_1/init","hash":"fc9e03a9c3","msgstr":"А, привіт."}
 {"key":"Conversations/Bank/Juniper/Banked Lines/bath_awaits/bath_awaits/init","hash":"a4f962fe07","msgstr":"Твоя ванна чекає! А от я - ні."}
 {"key":"Conversations/Bank/Juniper/Banked Lines/bath_awaits/bath_awaits/1","hash":"8781bf0594","msgstr":"Тож вирішуй уже або йди."}
@@ -8255,16 +8255,16 @@
 {"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_living_is_great/bathhouse_living_is_great/init","hash":"78dbfe603d","msgstr":"Жити просто в лазні - це має свої переваги, особливо в такі дні, як сьогодні."}
 {"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_warm/bathhouse_warm/init","hash":"0f54d87328","msgstr":"Жар від ванни тримає будівлю в теплі будь-якої пори року. Хіба не чудово?"}
 {"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work/init","hash":"4969cd4bc3","msgstr":"Узимку в лазні людно, а отже, тесери аж сиплються."}
-{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work/1","hash":"1cc2cdd4aa","msgstr":"Може, куплю ту нову кришталеву кулю, до якої давно придивляюся..."}
-{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_2/init","hash":"aa20a987e2","msgstr":"Узимку в лазні людно..."}
-{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_2/1","hash":"376862cca0","msgstr":"Чудовий час випробувати нові олії для ванни й трав'яні суміші."}
+{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work/1","hash":"1cc2cdd4aa","msgstr":"Може, куплю ту нову кришталеву кулю, до якої я давно придивляюся..."}
+{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_2/init","hash":"aa20a987e2","msgstr":"Взимку у лазні стає людно..."}
+{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_2/1","hash":"376862cca0","msgstr":"Чудовий час випробувати нові трав'яні суміші та олії для ванни."}
 {"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_3/init","hash":"5eadc03cf6","msgstr":"Твоя ванна чекає. Звісно, після оплати."}
 {"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_4/init","hash":"9b835260f5","msgstr":"Якщо хтось засиджується у ванні надто довго, я посилаю Дозі перевірити."}
-{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_4/1","hash":"b647e3c07c","msgstr":"Не те щоб мені було не байдуже."}
-{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_5/init","hash":"2c99d0eee2","msgstr":"По ванну? Тесери - на прилавок, ванна - праворуч. Ти знаєш, як усе влаштовано."}
-{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_6/init","hash":"3a5a5404cc","msgstr":"Біда з лазнею в тому, що так легко прийняти ванну будь-коли."}
-{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_6/1","hash":"50a817b8ea","msgstr":"Першого місяця, коли ми тут усе налагодили, я була схожа на родзинку."}
-{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_6/2","hash":"cee679d3f2","msgstr":"Спокусливу родзинку, звісно.","note":"Гра слів: «родзинка» — і сушений виноград, і принадність; в оригіналі sexy raisin."}
+{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_4/1","hash":"b647e3c07c","msgstr":"Не те щоб мені було до цього діло."}
+{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_5/init","hash":"2c99d0eee2","msgstr":"Прийняти ванну? Тесери - на прилавок, ванна - праворуч. Ти знаєш, як усе влаштовано."}
+{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_6/init","hash":"3a5a5404cc","msgstr":"Проблема в тому, що коли ти керуєш лазнею, то так легко прийняти ванну, коли заманеться."}
+{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_6/1","hash":"50a817b8ea","msgstr":"Протягом першого місяця, поки ми налагоджували роботу цього закладу, я виглядала як родзинка."}
+{"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_6/2","hash":"cee679d3f2","msgstr":"Як спокуслива родзинка, звісно.","note":"Гра слів: «родзинка» — і сушений виноград, і принадність; в оригіналі sexy raisin."}
 {"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_7/init","hash":"7075e62449","msgstr":"Дозі чудово впорався із сьогоднішньою сумішшю для ванни, [Ari]."}
 {"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_7/1","hash":"05d96fa668","msgstr":"Певна, йому буде приємно, якщо ти спробуєш."}
 {"key":"Conversations/Bank/Juniper/Banked Lines/bathhouse_work/bathhouse_work_8/init","hash":"005b132707","msgstr":"Пам'ятаю свою першу зиму в Містрії."}
@@ -30037,7 +30037,7 @@
 {"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/20","hash":"f49aed4380","msgstr":"Довкола тебе вирує таємна енергія, [Ari], але, бачу, я хибно зрозуміла її значення."}
 {"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/21","hash":"4ec58759d4","msgstr":"Я думала, переді мною хтось такий, як я, хто прийшов застовпити свою територію. Але тепер ясно. Загрози від тебе майже ніякої."}
 {"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/22","hash":"144b76761e","msgstr":"Поясню так, щоб навіть тобі було зрозуміло. Я приїхала до Містрії, бо тутешня магія унікальна. Її варто вивчати."}
-{"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/23","hash":"45ce14064b","msgstr":"А що селяни такі поступливі... приємний бонус. Вони п'ють будь-яке вариво, яке я їм дам."}
+{"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/23","hash":"45ce14064b","msgstr":"А те що селяни такі поступливі... приємний бонус. Вони п'ють будь-яке вариво, яке я їм дам."}
 {"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/23/prompts/0","hash":"c26a585319","msgstr":"Ти випробовуєш свої зілля на містянах? Дай їм спокій."}
 {"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/23/prompts/1","hash":"5152245970","msgstr":"Хіба не можна просто жити в мирі?"}
 {"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/24","hash":"77cfd0bce4","msgstr":"Ох, скажи ще раз. Я аж тремчу від страху."}
@@ -30047,9 +30047,9 @@
 {"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/28","hash":"a92deaed9e","msgstr":"Так, це може стати початком чудових... стосунків."}
 {"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/28/prompts/0","hash":"1d1a941b2d","msgstr":"Буде весело."}
 {"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/28/prompts/1","hash":"7102e0ada8","msgstr":"А в мене є вибір?"}
-{"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/29","hash":"2121baa444","msgstr":"Весело? Ой-ой... а в тобі є несподівані глибини, [Ari]."}
+{"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/29","hash":"2121baa444","msgstr":"Весело? Ой-ой... а в тобі є приховані сторони, [Ari]."}
 {"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/30","hash":"7c2c8a3cd8","msgstr":"Або ти, або жителі Містрії, тож... не дуже."}
-{"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/31","hash":"9c8d13e32b","msgstr":"Що ж... я просто в захваті, що ми дійшли згоди. Глянь лишень... захищаєш своїх односельців. Яке шляхетне серце. Яка відвага!"}
+{"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/31","hash":"9c8d13e32b","msgstr":"Що ж... я просто в захваті, що ми дійшли згоди. Глянь лишень... захищаєш своїх односельців. Як чудово. Яка відвага!"}
 {"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/32","hash":"88c203b1b3","msgstr":"Як мило."}
 {"key":"Cutscenes/Heart Events/Juniper/juniper_two_hearts/juniper_two_hearts/33","hash":"919ee001b1","msgstr":"О-ХО-ХО-ХО!"}
 {"key":"Cutscenes/Heart Events/March/march_eight_hearts/march_eight_hearts_follow_up_adeline/init","hash":"e0d45fb7d5","msgstr":"О, [Ari]!"}
